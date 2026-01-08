@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.car {
+    margin-top: 10px;
+}
+
+.bar {
+    margin-top: 30px;
+}
+
+.cart {
+    line-height: 110%;
+}
+
+.fff {
+    padding: 17px;
+    padding-left: 67px;
+}
+
+.bbb {
+    margin-top: 100px;
+}
+
+.ddd {
+    margin-top: 100px;
+}
+
+.mmm {
+    margin-top: 10px;
+}
+
+.sss {
+    margin-top: 100px;
+}
+
+.lll {
+    margin-top: 100px;
+}
+
+.www {
+    margin-top: 34px;
+}
+
+.fff {
+    margin-top: 22px;
+}
+
+.rrr {
+    margin-top: 20px;
+}
+
+.ttt {
+    margin-top: 26px;
+}
+
+@media only screen and (max-width:400px) {
+
+    * {
+        overflow: scroll;
+    }
+
+    nav {
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    .ul {
+        display: none;
+    }
+
+    .fff {
+        display: none;
+    }
+
+    .ggg {
+        display: block;
+    }
+
+    .bbb {
+        display: block;
+    }
+
+    .jjj {
+        overflow: hidden;
+    }
+
+    .cart {
+        font-size: 60px;
+    }
+
+    .car {
+        width: 399px;
+    }
+
+    .nnn {
+        width: 200px;
+    }
+
+    .bbb {
+        margin-left: 20px;
+    }
+
+    .ddd {
+        grid-template-columns: 1fr 1fr;
+        margin-top: 20px;
+    }
+
+    .ddd img {
+        margin-top: 30px;
+    }
+
+    .kkk {
+        grid-template-columns: 1fr;
+        margin-top: 20px;
+    }
+
+    .fuu {
+        width: 300px;
+        line-height: 100%;
+        overflow: hidden;
+    }
+
+    .zel {
+        width: 300px;
+    }
+
+    .vvv {
+        width: 200px;
+    }
+
+    .sss {
+        grid-template-columns: 1fr;
+    }
+    .abdurahimm{
+    display: block;
+    margin-top:30px;
+    margin: auto;
+    }
+}
